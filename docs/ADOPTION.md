@@ -242,6 +242,8 @@ O agente prepara a lista e os comandos `gh`. A execução depende de autorizaç�
 
 **Labels**: `homol`, `hotfix`, `release:minor`, `release:major`.
 
+**Política de Actions (só repositório público)**: desde 2 de dezembro de 2026 o GitHub bloqueia `pull_request_target` em repositórios públicos sem política própria, e o _Trigger deploy envs_ falha com _startup failure_. Crie em _Settings → Actions → Policies_ uma política `active` que permita o evento `pull_request_target`. Repositórios privados e internos não são afetados.
+
 **Variáveis**
 
 - `ENV_URL_DEV`, `ENV_URL_HOMOL`, `ENV_URL_PRODUCTION`.
