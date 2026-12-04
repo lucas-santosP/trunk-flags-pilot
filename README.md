@@ -6,6 +6,7 @@ O piloto anterior (Modelo T, trunk-based + feature flags) está preservado na ta
 
 - Setup das contas: [docs/SETUP.md](docs/SETUP.md)
 - Roteiro de cenários: [docs/PILOT.md](docs/PILOT.md)
+- Como aplicar em outro repositório: [docs/ADOPTION.md](docs/ADOPTION.md)
 
 ## Ideia central
 

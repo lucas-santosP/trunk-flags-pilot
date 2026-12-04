@@ -71,7 +71,8 @@ Conventional Commits: `feat: …`, `fix: …`, `chore: …`, `docs: …`, `refac
 | Arquivo                   | Tipo         | `name:`             | Gatilhos                                               |
 | ------------------------- | ------------ | ------------------- | ------------------------------------------------------ |
 | `ci.yml`                  | entrada      | CI                  | PR                                                     |
-| `deploy-envs.yml`         | entrada      | Deploy dev & homol  | push na `main`, fim do CI, manual                      |
+| `deploy-dev.yml`          | entrada      | Deploy dev          | push na `main`, fim do CI, manual, trigger             |
+| `deploy-homol.yml`        | entrada      | Deploy homol        | push na `main`, fim do CI, manual, trigger             |
 | `trigger-deploy-envs.yml` | entrada      | Trigger deploy envs | eventos e reviews de PR                                |
 | `deploy-production.yml`   | entrada      | Deploy production   | push na `main`                                         |
 | `rollback-production.yml` | entrada      | Rollback production | manual                                                 |
